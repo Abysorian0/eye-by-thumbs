@@ -1,0 +1,8 @@
+{
+  "name": "eye by ThUMBS",
+  "description": "An exclusive, subscription-based platform featuring visionary articles, multimedia content, and private consultations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
